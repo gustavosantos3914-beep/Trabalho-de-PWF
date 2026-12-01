@@ -1,0 +1,72 @@
+# 🎟️ Conecta Eventos
+
+**Descubra experiências. Viva momentos.**
+
+O Conecta Eventos é um portal de eventos desenvolvido como trabalho final da disciplina de Programação Web Front-End, do segundo período do curso.
+
+O projeto tem como objetivo apresentar eventos, consultar informações sobre programação e oferecer simuladores interativos para compra e gerenciamento de ingressos.
+
+## 🚀 Tecnologias utilizadas
+
+- HTML5 — estruturação da página.
+- CSS3 — estilização, layout e responsividade.
+- JavaScript — interatividade, manipulação do DOM e validações.
+
+## 🎨 Identidade visual
+
+O projeto utiliza o estilo **Dark Neon**, combinando principalmente as cores preto e roxo, proporcionando uma aparência moderna e tecnológica.
+
+## ✨ Funcionalidades
+
+- Apresentação de eventos com imagens, datas e locais.
+- Tabela com a programação dos eventos.
+- Simulador de compra de ingressos.
+- Classificação de participantes por idade.
+- Verificação de acesso aos eventos.
+- Cálculo de preços por categoria de ingresso: inteira, meia-entrada e VIP.
+- Geração de ingressos numerados.
+- Simulação de lotação e venda de ingressos por lotes.
+- Personalização da página com o nome do visitante.
+- Alternância entre tema claro e escuro.
+- Exibição e ocultação da programação.
+- Limpeza geral dos campos e resultados.
+
+## 📱 Responsividade
+
+O site foi desenvolvido para se adaptar a diferentes tamanhos de tela, incluindo computadores, tablets e celulares.
+
+## 📂 Estrutura do projeto
+
+```text
+conecta-eventos/
+│
+├── index.html
+├── estilos.css
+├── scripts.js
+├── README.md
+│
+└── Imagem/
+    ├── evento1.jpg
+    ├── evento2.jpg
+    ├── evento3.jpg
+    └── evento4.jpg
+```
+
+## ▶️ Como executar o projeto
+
+1. Faça o download ou clone este repositório.
+2. Abra a pasta do projeto no Visual Studio Code.
+3. Abra o arquivo `index.html` no navegador.
+4. Explore os eventos e utilize os simuladores disponíveis.
+
+## 👨‍💻 Desenvolvedor
+
+**Gustavo Moura**
+
+Projeto acadêmico desenvolvido para a disciplina de Programação Web Front-End.
+
+**Instituição:** IFPI
+
+---
+
+*Conecta Eventos — Descubra experiências. Viva momentos.*
