@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conecta Eventos</title>
+    <link rel = "stylesheet" href="estilos.css">
+    <script src="scripts.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Conecta Eventos</h1>
+        <p>Descubra experiências. Viva momentos.</p>
+
+
+      <nav>
+    <a href="#inicio">Início</a>
+    <a href="#eventos">Eventos</a>
+    <a href="#programacao">Programação</a>
+    <a href="#ingressos">Ingressos</a>
+    <a href="#contato">Contato</a>
+</nav>
+
+
+        <button type="button" id="btnTema">
+            Alternar tema
+        </button>
+
+    </header>
+    <main>
+       
+<section id="inicio">
+    <h2>Bem-Vindo ao Conecta Eventos !!</h2>
+    <p>Encontre os melhores eventos e viva experiências.</p>
+
+    <label for="nomeVisitante">Digite seu nome:</label>
+    <input type="text" id="nomeVisitante" placeholder="Seu nome">
+
+    <button type="button" id="btnPersonalizar">
+        Personalizar página
+    </button>
+
+    <p id="mensagemPersonalizada"></p>
+</section>
+
+
+        <section id = "eventos">
+            <h2>Proximos eventos</h2>
+
+            <article>
+                <img src = "Imagem/evento1.jpg" alt ="Festival de música">
+                <div>
+                    <h3>Festival Conecta Music</h3>
+                    <p>Uma experiência incrível de música e diversão.</p>
+                    <p>Data: 30/12/2026</p>
+                    <p>Local: Teresina - PI</p>
+                    <button>ver detalhes</button>
+                </div>
+            </article>
+
+            <article>
+                <img src = "Imagem/evento2.jpg" alt ="Eevento de Tecnologia">
+                <div>
+                    <h3>Tech Innovation</h3>
+                    <p>Conheça as novidades do mundo da tecnologia.</p>
+                     <p>Data: 15/01/2027</p>
+                    <p>Local: Teresina - PI</p>
+                    <button>ver detalhes</button>
+                </div>
+            </article>
+
+            <article>
+                <h3>Workshop de Programação</h3>
+                <img src="Imagem/evento3.jpg" alt="WorkShop de Programação">
+                <div>
+                    <p>Aprenda novas habilidades e desenvolva projetos.</p>
+                    <p>Data: 20/01/2027</p>
+                    <p>Local: IFPI</p>
+                    <button>ver detalhes</button>
+                </div>
+            </article>
+
+            <article>
+                <img src="Imagem/evento4.jpg" alt="Festival Cultural">
+                <div>
+                    <h3>Festival Cultural</h3>
+                    <p>Uma celebração de arte, cultura e criatividade</p>
+                    <p>Data: 25/01/2027</p>
+                    <p>Local: Teresina - PI</p>
+                    <button>ver detalhes</button>
+
+                </div>
+            </article>
+        </section>
+
+        <section id = "programacao">
+            <h2>Programação de eventos</h2>
+            <button type = "button"id = "btnInformacoes">
+                Esconder programação
+            </button>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Eventos</th>
+                        <th>Data</th>
+                        <th>Horário</th>
+                        <th>Preço</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Conecta Music</td>
+                        <td>30/12/2026</td>
+                        <td>19:00</td>
+                        <td>R$: 50,00</td>
+                    </tr>
+                    <tr>
+                        <td>Tech Innovation</td>
+                        <td>15/01/2027</td>
+                        <td>14:00</td>
+                        <td>R$: 35,00</td>
+                    </tr>
+
+                    <tr>
+                        <td>Workshop de Programação</td>
+                        <td>20/01/2027</td>
+                        <td>18:00</td>
+                        <td>R$: 40,00</td>
+                    </tr>
+
+                    <tr>
+                        <td>Festival Cultural</td>
+                        <td>25/01/2027</td>
+                        <td>18:00</td>
+                        <td>R$: 40,00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <aside id = "ingressos">
+            <h2>Simulador de ingressos</h2>
+              <p>Calcule o valor da sua compra!</p>
+
+    <label for="eventoCompra">Escolha o evento:</label>
+
+    <select id="eventoCompra">
+        <option value="">Selecione um evento</option>
+        <option value="50">Festival Conecta Music - R$ 50,00</option>
+        <option value="35">Tech Innovation - R$ 35,00</option>
+        <option value="40">Workshop de Programação - R$ 40,00</option>
+        <option value="40">Festival Cultural - R$ 40,00</option>
+    </select>
+
+    <label for="quantidadeIngressos">
+        Quantidade de ingressos:
+    </label>
+
+    <input
+        type="number"
+        id="quantidadeIngressos"
+        placeholder="Digite a quantidade"
+        min="1"
+    >
+
+    <button type="button" id="btnCalcular">
+        Calcular compra
+    </button>
+
+    <p id="resultadoCompra">
+        O resultado aparecerá aqui.
+    </p>
+
+    <hr>
+    <h3>Classificação do participação</h3>
+    <label for="IdadeParticipante">Digite sua idade:</label>
+
+    <input
+    type ="number"
+    id = "IdadeParticipante"
+    placeholder = "Ex: 20"
+    min="0"
+    >
+
+    <button type = "button" id = btnClassificar>
+    Classificar idade
+    </button>
+
+    <p id = "resultadoIdade">
+        A Classificação aparecerá aqui.
+    </p>
+    
+<hr>
+
+<h3>Verificação de acesso</h3>
+
+<label for="idadeAcesso">Idade do participante:</label>
+<input type="number" id="idadeAcesso" min="0" placeholder="Digite sua idade">
+
+<label for="possuiIngresso">Possui ingresso ou convite?</label>
+<select id="possuiIngresso">
+    <option value="">Selecione</option>
+    <option value="sim">Sim</option>
+    <option value="nao">Não</option>
+</select>
+
+<label for="bloqueado">Está bloqueado?</label>
+<select id="bloqueado">
+    <option value="">Selecione</option>
+    <option value="sim">Sim</option>
+    <option value="nao">Não</option>
+</select>
+
+<button type="button" id="btnVerificar">
+    Verificar acesso
+</button>
+
+<p id="resultadoAcesso">
+    Resultado da verificação aparecerá aqui.
+</p>
+
+<hr>
+
+<h3>Categoria de ingresso</h3>
+
+<label for="categoriaIngresso">Escolha a categoria:</label>
+
+<select id="categoriaIngresso">
+    <option value="">Selecione uma categoria</option>
+    <option value="inteira">Inteira</option>
+    <option value="meia">Meia-entrada</option>
+    <option value="vip">VIP</option>
+</select>
+
+<button type="button" id="btnCategoria">
+    Consultar preço
+</button>
+
+<p id="resultadoCategoria">
+    O preço aparecerá aqui.
+</p>
+
+
+
+<hr>
+
+<h3>Gerar ingressos</h3>
+
+<p>Gere sua lista de ingressos numerados.</p>
+
+<button type="button" id="btnGerarIngressos">
+    Gerar ingressos
+</button>
+
+<p id="resultadoIngressos">
+    Seus ingressos aparecerão aqui.
+</p>
+
+
+
+<hr>
+<h3>Simulador de lotação</h3>
+<p>Simule a venda de ingressos até atingir a capacidade do evento.</p>
+
+<label for="capacidadeMaxima">Capacidade máxima:</label>
+<input type="number" id="capacidadeMaxima" min="1" placeholder="Ex: 100">
+
+<label for="vendaLote">Ingressos vendidos por lote:</label>
+<input type="number" id="vendaLote" min="1" placeholder="Ex: 10">
+
+<button type="button" id="btnSimularLotacao">
+    Simular lotação
+</button>
+
+<p id="resultadoLotacao">O resultado aparecerá aqui.</p>
+
+
+<hr>
+
+<h3>Limpeza geral</h3>
+<p>Limpe todos os campos e resultados dos simuladores.</p>
+
+<button type="button" id="btnLimparTudo">
+    Limpar tudo
+</button>
+
+
+</aside>
+
+    </main>
+
+
+    <footer id = "contato">
+        <p>Conecta Eventos - todos os direitos reservados.</p>
+        <p>Desenvolvido por: Gustavo Moura</p>
+        <p>IFPI - Programação Web Front-End </p>
+    </footer>
+
+</body>
+</html>
